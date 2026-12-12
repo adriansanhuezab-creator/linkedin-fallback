@@ -1,18 +1,18 @@
 {
  "source": "jobspy-linkedin",
- "generated_at": "2026-12-11T04:41:50Z",
+ "generated_at": "2026-12-12T04:28:19Z",
  "search_term": "BI Analyst OR Financial Analyst OR Data Consultant OR Automation Analyst OR Analytics Engineer",
  "location": "Chile",
  "hours_old": 26,
  "apify": {
-  "monthly_usage_usd": 1.4798,
+  "monthly_usage_usd": 1.6801,
   "max_monthly_usage_usd": 5.0,
-  "remaining_usd": 3.5202,
+  "remaining_usd": 3.3199,
   "cycle_start": "2026-11-30T00:00:00.000Z",
   "cycle_end": "2026-12-29T23:59:59.999Z"
  },
  "status": "skipped",
- "reason": "apify has quota (remaining USD 3.5202)",
+ "reason": "apify has quota (remaining USD 3.3199)",
  "item_count": 0,
  "page_size": 10,
  "pages": []
